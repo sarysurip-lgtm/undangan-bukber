@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Bukber - MS Wedding Pro</title>
+    <meta name="description"
+        content="Undangan digital interaktif Bukber MS Wedding Pro. Ramadhan penuh berkah, kebersamaan lebih indah.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Light Particles Background -->
+    <div id="particles-container"></div>
+
+    <!-- Opening Screen -->
+    <section id="opening-screen" class="opening-screen">
+        <div class="opening-bg">
+            <!-- Logo Depan -->
+            <img src="images/logo%20ms%20wedding%20pro.png" alt="Logo MS Wedding Pro" class="img-placeholder"
+                data-label="Logo MS Wedding Pro">
+        </div>
+        <div class="opening-content">
+            <h3 class="subtitle fade-up">Undangan Buka Bersama</h3>
+            <h1 class="title fade-up delay-1">Bukber MS Wedding Pro</h1>
+            <p class="tagline fade-up delay-2">Ramadhan penuh berkah, kebersamaan lebih indah.</p>
+            <button id="btn-open" class="btn-primary fade-up delay-3">
+                <i class="fa-solid fa-envelope-open-text"></i> Buka Undangan
+            </button>
+        </div>
+    </section>
+
+    <!-- Main Content (Hidden Initially) -->
+    <main id="main-content" class="hidden">
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content" data-aos="fade-up">
+                <h3 class="hero-subtitle">Bismillahirahmanirrahim</h3>
+                <h2 class="hero-title">Bukber MS Wedding Pro</h2>
+                <div class="hero-illustration">
+                    <!-- Ilustrasi Depan -->
+                    <img src="images/logo%20ms%20wedding%20pro.png" alt="Logo MS Wedding Pro" class="img-placeholder"
+                        data-label="Logo MS Wedding Pro">
+                </div>
+                <p class="hero-tagline">“Ramadhan penuh berkah, kebersamaan lebih indah.”</p>
+                <div class="scroll-indicator">
+                    <span>Gulir ke bawah</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Details -->
+        <section id="event-details" class="event-details py-section">
+            <div class="container" data-aos="fade-up">
+                <div class="card-elegant">
+                    <div class="card-header">
+                        <i class="fa-solid fa-mosque icon-gold"></i>
+                        <h2>Waktu & Tempat</h2>
+                    </div>
+                    <div class="card-body">
+                        <div class="detail-item">
+                            <i class="fa-regular fa-calendar-alt line-icon"></i>
+                            <div>
+                                <h4>Tanggal</h4>
+                                <p>01 Maret 2026</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-regular fa-clock line-icon"></i>
+                            <div>
+                                <h4>Waktu</h4>
+                                <p>17.00 WIB – Selesai</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fa-solid fa-location-dot line-icon"></i>
+                            <div>
+                                <h4>Lokasi</h4>
+                                <p>Sambidalem, Gunung Kaler,<br>Tangerang</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://maps.google.com/?q=Sambidalem, Gunung Kaler, Tangerang" target="_blank"
+                            class="btn-outline">
+                            <i class="fa-solid fa-map-location-dot"></i> Lihat Lokasi
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown Timer -->
+        <section id="countdown" class="countdown py-section">
+            <div class="container text-center" data-aos="zoom-in">
+                <h2 class="section-title">Menuju Hari Bahagia</h2>
+                <div class="timer-container">
+                    <div class="timer-box">
+                        <span id="days">00</span>
+                        <p>Hari</p>
+                    </div>
+                    <div class="timer-box">
+                        <span id="hours">00</span>
+                        <p>Jam</p>
+                    </div>
+                    <div class="timer-box">
+                        <span id="minutes">00</span>
+                        <p>Menit</p>
+                    </div>
+                    <div class="timer-box">
+                        <span id="seconds">00</span>
+                        <p>Detik</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Illustration Gallery -->
+        <section id="gallery" class="gallery py-section">
+            <div class="container">
+                <h2 class="section-title text-center" data-aos="fade-up">Galeri Momen</h2>
+                <div class="gallery-grid">
+                    <!-- Gambar Galeri 1 -->
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                        <img src="images/1.jpeg" alt="Galeri 1" class="gallery-img">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <!-- Gambar Galeri 2 -->
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                        <img src="images/2.jpeg" alt="Galeri 2" class="gallery-img">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <!-- Gambar Galeri 3 -->
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                        <img src="images/3.jpeg" alt="Galeri 3" class="gallery-img">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                    <!-- Gambar Galeri 4 -->
+                    <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+                        <img src="images/4.jpeg" alt="Galeri 4" class="gallery-img">
+                        <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message / Guestbook -->
+        <section id="guestbook" class="guestbook py-section">
+            <div class="container" data-aos="fade-up">
+                <h2 class="section-title text-center">Buku Tamu</h2>
+                <div class="guestbook-card card-elegant">
+                    <form id="rsvp-form" class="rsvp-form">
+                        <div class="form-group">
+                            <label for="name">Nama Anda</label>
+                            <input type="text" id="name" placeholder="Masukkan nama..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Ucapan & Doa</label>
+                            <textarea id="message" rows="4" placeholder="Tuliskan pesan..." required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="attendance">Kehadiran</label>
+                            <select id="attendance" required>
+                                <option value="Hadir">InsyaAllah Hadir</option>
+                                <option value="Tidak Hadir">Maaf, Tidak Bisa Hadir</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-primary w-100">Kirim Pesan</button>
+                    </form>
+                    <div id="messages-list" class="messages-list">
+                        <!-- Messages will be appended here -->
+                        <div class="message-item">
+                            <div class="message-header">
+                                <span class="message-name">Admin MS Wedding</span>
+                                <span class="message-badge hadir">Hadir</span>
+                            </div>
+                            <p class="message-text">Ditunggu kehadirannya ya keluarga besar! 🌙✨</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact py-section">
+            <div class="container text-center" data-aos="fade-up">
+                <h2 class="section-title">Hubungi Kami</h2>
+                <div class="contact-links">
+                    <a href="https://wa.me/6285778099363" target="_blank" class="contact-btn whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i> +62 85778099363
+                    </a>
+                    <a href="https://www.instagram.com/ms._wedding_pro?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                        target="_blank" class="contact-btn instagram">
+                        <i class="fa-brands fa-instagram"></i> @ms._wedding_pro
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer text-center">
+            <div class="container">
+                <p class="closing-quote">“Semoga Allah memberkahi puasa kita dan menjadikan kita bagian dari orang-orang
+                    yang bertakwa.”</p>
+                <div class="footer-divisor"></div>
+                <h3 class="footer-title">MS Wedding Pro</h3>
+                <p class="copyright">&copy; 2026 MS Wedding Pro. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Lightbox for Gallery -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Floating Audio Control -->
+    <div class="audio-control" id="audio-control">
+        <i class="fa-solid fa-music" id="audio-icon"></i>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="bg-music" loop>
+        <source src="audio/marhaban-ya-ramadhan.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
